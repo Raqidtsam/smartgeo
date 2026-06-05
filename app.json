@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "smartgeo",
+    "slug": "smartgeo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "smartgeo",
+    "userInterfaceStyle": "automatic",
+
+    "ios": {
+      "icon": "./assets/expo.icon",
+      "config": {
+        "googleMapsApiKey": "AIzaSyDKDllMsD5IlMpMQhj4x0TbyiiRfneJZY0"
+      }
+    },
+
+    "android": {
+      "package": "com.anonymous.smartgeo",
+      "predictiveBackGestureEnabled": false,
+
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyDKDllMsD5IlMpMQhj4x0TbyiiRfneJZY0"
+        }
+      }
+    },
+
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+
+
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
